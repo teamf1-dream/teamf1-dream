@@ -1,14 +1,13 @@
 <div align="center">
 
-# Rishika Kunta
+# Aditi Ashish Gawande
 
-### Business Analyst | Data Analytics | Trust & Safety
+### Data Analyst · ML Engineer · Research Scientist
 
-*Results-driven analyst bridging financial services, data storytelling, and operational intelligence*
+*Translating complex data into actionable business insights across retail, research, and energy sectors*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rishika-kunta-184b3216b)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishikakunta06@gmail.com)
-[![Location](https://img.shields.io/badge/United%20States-📍-lightgrey?style=for-the-badge)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aditigawande)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ag9500@nyu.edu)
 
 </div>
 
@@ -16,156 +15,158 @@
 
 ## 🧭 About Me
 
-Results-driven Business Analyst with 3+ years of combined experience in financial services analytics and Trust & Safety operations. Proven ability to lead business process analysis, stakeholder management, and data-driven decision-making across cross-functional teams. Skilled in translating complex business requirements into actionable insights through interactive dashboards, structured reporting, and Agile collaboration.
+Results-driven **Data Analyst** with 4 years of combined academic and professional experience translating complex data into actionable business insights. I specialize in building dashboards, predictive models, and end-to-end analytics solutions across retail, research, and energy sectors.
 
-Holds an **M.S. in Business Analytics from Webster University, USA**. Proficient in SQL, Power BI, Tableau, and Excel with a strong track record of improving reporting efficiency and operational accuracy.
+From forecasting client sales at **Louis Vuitton** to engineering GenAI-powered ESG analytics tools on **AWS**, and contributing to peer-reviewed dental health research at **NYU**, I thrive at the intersection of rigorous analysis and real-world impact. I partner closely with cross-functional stakeholders — from merchandising and supply chain teams to senior leadership — to deliver recommendations that drive client retention, operational efficiency, and sustainable business growth.
+
+Currently finishing my **MS in Computer Science at New York University** (GPA 3.77), I bring deep fluency in Python, SQL, Power BI, cloud platforms (GCP & AWS), and modern ML/AI techniques including RAG, NLP, and survival analysis.
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack
 
-**Analytics & Visualization**
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash%2FShell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**Data & Analytics**
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel%20Advanced-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3C7EBB?style=flat-square&logo=python&logoColor=white)
 
-**Data & Databases**
+**Machine Learning & AI**
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Relational DBs](https://img.shields.io/badge/Relational%20Databases-336791?style=flat-square&logo=mysql&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL%20Concepts-FF6F00?style=flat-square&logo=apacheairflow&logoColor=white)
-![Data Mining](https://img.shields.io/badge/Data%20Mining-8E44AD?style=flat-square&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-8A2BE2?style=flat-square&logo=python&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat-square&logo=openai&logoColor=white)
 
-**Business Analysis**
+**Statistical Methods**
 
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile-29ABE2?style=flat-square&logo=scrumalliance&logoColor=white)
-![Waterfall](https://img.shields.io/badge/Waterfall-607D8B?style=flat-square&logoColor=white)
-![UAT](https://img.shields.io/badge/UAT-43A047?style=flat-square&logoColor=white)
+![OLS Regression](https://img.shields.io/badge/OLS%20Regression-2E86AB?style=flat-square)
+![SARIMAX](https://img.shields.io/badge/SARIMAX-A23B72?style=flat-square)
+![Logistic Regression](https://img.shields.io/badge/Logistic%20Regression-F18F01?style=flat-square)
+![Survival Analysis](https://img.shields.io/badge/Survival%20Analysis-C73E1D?style=flat-square)
+![Multilevel Frailty Models](https://img.shields.io/badge/Multilevel%20Frailty%20Models-3B1F2B?style=flat-square)
 
-**Trust & Safety**
+**Cloud & DevOps**
 
-![Phishing Analysis](https://img.shields.io/badge/Phishing%20%26%20Fraud%20Analysis-D32F2F?style=flat-square&logo=shield&logoColor=white)
-![Risk Mitigation](https://img.shields.io/badge/Risk%20Mitigation-B71C1C?style=flat-square&logoColor=white)
-
-**Other**
-
-![Statistical Analysis](https://img.shields.io/badge/Statistical%20Analysis-5C6BC0?style=flat-square&logoColor=white)
-![ML Fundamentals](https://img.shields.io/badge/Machine%20Learning%20Fundamentals-FF6F00?style=flat-square&logo=scikitlearn&logoColor=white)
-![Digital Marketing](https://img.shields.io/badge/Digital%20Marketing-1565C0?style=flat-square&logo=googleads&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP%20BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
 ## 💻 Terminal Stats
 
-```bash
-$ analyst --profile rishika-kunta
-
-╔══════════════════════════════════════════════════════════╗
-║              RISHIKA KUNTA — ANALYST PROFILE             ║
-╠══════════════════════════════════════════════════════════╣
-║  Experience         │  3+ Years                          ║
-║  Current Role       │  Business Analyst @ Charles Schwab ║
-║  KPI Dashboards     │  10+ Designed & Maintained         ║
-║  Reporting Effort   │  ~30% Reduction via Automation     ║
-║  Data Scale         │  2M+ Rows Analyzed                 ║
-║  Stakeholders       │  15+ Across Departments            ║
-║  Workstreams Led    │  3 Cross-Functional                ║
-║  Compliance Rate    │  100% Internal Reporting Standards  ║
-║  SLA Adherence      │  98%+ (Accenture, 2-Year Tenure)   ║
-║  False Positives    │  ~20% Reduction via Process Remodel ║
-║  Threats Reviewed   │  100+ Daily (Phishing/Fraud)       ║
-╠══════════════════════════════════════════════════════════╣
-║  Core Stack         │  SQL · Power BI · Tableau · Excel  ║
-║  Methodology        │  Agile · Waterfall · JIRA          ║
-║  Domain Focus       │  FinServ · Trust & Safety          ║
-╚══════════════════════════════════════════════════════════╝
-
-$ _
+```
+╔══════════════════════════════════════════════════════════════╗
+║              aditi@portfolio ~ % ./career --stats            ║
+╠══════════════════════════════════════════════════════════════╣
+║  Experience .............. 4 years (academic + professional) ║
+║  Current Role ............ Data Analyst @ Louis Vuitton      ║
+║  Forecast Accuracy ....... 98% (OLS + SARIMAX model)         ║
+║  Reservoir Model Acc. .... 94% (OVR Logistic Regression)     ║
+║  Traffic Sign Model Acc. . 94.2% (R-CNN, 12,630 test images) ║
+║  Cloud Platforms ......... AWS (Bedrock, Lambda, S3) · GCP   ║
+║  Research Papers ......... Co-authored (NYU Dentistry)       ║
+║  Industries .............. Retail · Energy · Research · AI   ║
+║  Sectors Covered ......... Luxury · Healthcare · ESG · CV    ║
+╚══════════════════════════════════════════════════════════════╝
 ```
 
 ---
 
 ## 🎓 Education
 
-| Degree | Institution | Period |
-|--------|-------------|--------|
-| 🎓 Master of Science — Business Analytics | Webster University | 2023 – 2025 |
-| 🎓 Bachelor of Business Administration (BBA) | University | 2018 – 2021 |
-
----
-
-## 🏆 Achievements & Involvement
-
-- 🎪 **Leadership Roles** — Event management, marketing, and IT team contributions across university programs including E-Cell SMC, Fiesta Novata, and Pioneera.
-- 🤝 **Community Impact** — Active volunteer in social responsibility and outreach initiatives; brand ambassador experience developing professional communication and personal branding skills.
+| Degree | Institution | GPA | Graduation |
+|---|---|---|---|
+| MS Computer Science | New York University | 3.77 / 4.0 | May 2025 |
+| BS Computer Science | SRM University | 3.82 / 4.0 | May 2023 |
 
 ---
 
 ## 🚀 Featured Projects
 
-> *Projects sourced from my GitHub portfolio.*
+> *Projects sourced from my GitHub repositories.*
 
 ---
 
-### 📊 [retail-sales-sql-analysis](https://github.com/rishikakunta/retail-sales-sql-analysis)
-**Language:** SQL / Data Analysis
+### 📊 [retail-sales-sql-analysis](https://github.com/aditigawande/retail-sales-sql-analysis)
 
-A portfolio SQL project analyzing retail sales data with **15+ queries** covering aggregations, joins, window functions, and CTEs — paired with an Excel summary dashboard for reporting.
+A portfolio SQL project analyzing retail sales data with **15+ queries** covering aggregations, joins, window functions, and CTEs, plus an Excel summary dashboard.
 
-**Highlights:**
-- Advanced SQL techniques: `JOIN`, `CTE`, `Window Functions`, `Aggregations`
-- Excel dashboard layer for stakeholder-ready output
-- Demonstrates end-to-end data analysis workflow
-
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+`SQL` `Excel` `CTEs` `Window Functions` `Data Analysis`
 
 ---
 
-### 📈 [Business-Dashboard](https://github.com/rishikakunta/Business-Dashboard)
-**Language:** HTML
+### 💼 [Job-Radar-](https://github.com/aditigawande/Job-Radar-)
 
-An interactive business dashboard project focused on data visualization and KPI reporting — built to surface key business metrics in a clean, accessible format.
+A platform helping IT job seekers land jobs faster by consolidating job applications into a single unified interface — streamlining the search-to-apply pipeline.
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Data Visualization](https://img.shields.io/badge/Data%20Visualization-F2C811?style=flat-square&logoColor=black)
+`TypeScript` `Job Search` `Full Stack` `Platform`
 
 ---
 
-### 💰 [Expenses-Dashboard](https://github.com/rishikakunta/Expenses-Dashboard)
-**Language:** HTML
+### 📈 [algotrading-dashboard](https://github.com/aditigawande/algotrading-dashboard)
 
-A financial expenses tracking dashboard built with HTML, designed to provide clear visual summaries of spending patterns and budget analysis.
+An algorithmic trading dashboard built with HTML — visualizing trading signals, performance metrics, and market data in an interactive interface.
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Finance](https://img.shields.io/badge/Finance%20Analytics-217346?style=flat-square&logoColor=white)
+`HTML` `Dashboard` `Finance` `Data Visualization`
 
 ---
 
-### 🔍 [Job-Radar-](https://github.com/rishikakunta/Job-Radar-)
-**Language:** TypeScript
+### 💸 [Expenses-Dashboard](https://github.com/aditigawande/Expenses-Dashboard)
 
-A platform built to help IT job seekers land jobs faster by consolidating job applications into a single unified platform — reducing search friction and improving application efficiency.
+An interactive expenses tracking dashboard built in HTML for monitoring and visualizing personal or business spending patterns.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
----
-
-### 🍽️ [Food-inn-Restaurant](https://github.com/rishikakunta/Food-inn-Restaurant)
-
-A restaurant-themed web project showcasing front-end development and UI design skills.
+`HTML` `Dashboard` `Analytics` `Finance`
 
 ---
 
-### 🧑‍🍳 [ginnys-kitchen-website](https://github.com/rishikakunta/ginnys-kitchen-website)
-**Language:** Python
+### 🏢 [Business-Dashboard](https://github.com/aditigawande/Business-Dashboard)
 
-A Python-based website project for a kitchen/food brand, combining back-end scripting with a web presentation layer.
+A business intelligence dashboard built in HTML, designed to surface key operational and performance metrics in a clean, accessible format.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+`HTML` `BI Dashboard` `Analytics`
+
+---
+
+### 🍽️ [ginnys-kitchen-website](https://github.com/aditigawande/ginnys-kitchen-website)
+
+A Python-powered website for a kitchen/restaurant brand — combining backend logic with a polished front-end experience.
+
+`Python` `Web Development` `Full Stack`
+
+---
+
+### 👥 [F1-DREAM-JOBS-HRMS](https://github.com/aditigawande/F1-DREAM-JOBS-HRMS)
+
+A Human Resource Management System (HRMS) built in JavaScript — designed to manage employee records, workflows, and organizational operations.
+
+`JavaScript` `HRMS` `Full Stack` `Web App`
+
+---
+
+### 🤖 [gitboost-ai](https://github.com/aditigawande/gitboost-ai)
+
+An AI-powered TypeScript tool designed to enhance and automate developer workflows around GitHub activity and productivity.
+
+`TypeScript` `AI` `Developer Tools` `Automation`
 
 ---
 
@@ -173,20 +174,15 @@ A Python-based website project for a kitchen/food brand, combining back-end scri
 
 <div align="center">
 
-| Channel | Details |
-|---------|---------|
-| 📧 Email | [rishikakunta06@gmail.com](mailto:rishikakunta06@gmail.com) |
-| 💼 LinkedIn | [linkedin.com/in/rishika-kunta-184b3216b](https://linkedin.com/in/rishika-kunta-184b3216b) |
-| 📍 Location | United States |
+[![Email](https://img.shields.io/badge/ag9500@nyu.edu-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ag9500@nyu.edu)
+[![LinkedIn](https://img.shields.io/badge/linkedin.com%2Fin%2Faditigawande-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aditigawande)
 
-*Open to Business Analyst, Data Analytics, and Trust & Safety opportunities.*
+*Open to Data Analyst, Data Science, and ML Engineering roles — let's connect!*
 
 </div>
 
 ---
 
 <div align="center">
-
-*Built with data, driven by insight.*
-
+<sub>Built with 💙 · Powered by data, curiosity, and too much coffee</sub>
 </div>
