@@ -1,172 +1,120 @@
 <div align="center">
 
-# Aditi Ashish Gawande
+# GITBOOSTAI
 
-### Data Analyst · ML Engineer · Research Scientist
+### Data Engineer | ETL & Cloud Data Infrastructure
 
-*Translating complex data into actionable business insights across retail, research, and energy sectors*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aditigawande)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ag9500@nyu.edu)
+*Results-driven Data Engineer with 4 years of experience designing and delivering scalable data pipelines, ETL workflows, and machine learning solutions across financial services and insurance domains.*
 
 </div>
 
 ---
 
-## 🧭 About Me
-
-Results-driven **Data Analyst** with 4 years of combined academic and professional experience translating complex data into actionable business insights. I specialize in building dashboards, predictive models, and end-to-end analytics solutions across retail, research, and energy sectors.
-
-From forecasting client sales at **Louis Vuitton** to engineering GenAI-powered ESG analytics tools on **AWS**, and contributing to peer-reviewed dental health research at **NYU**, I thrive at the intersection of rigorous analysis and real-world impact. I partner closely with cross-functional stakeholders — from merchandising and supply chain teams to senior leadership — to deliver recommendations that drive client retention, operational efficiency, and sustainable business growth.
-
-Currently finishing my **MS in Computer Science at New York University** (GPA 3.77), I bring deep fluency in Python, SQL, Power BI, cloud platforms (GCP & AWS), and modern ML/AI techniques including RAG, NLP, and survival analysis.
-
----
-
 ## 🛠️ Tech Stack
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash%2FShell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
-**Data & Analytics**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3C7EBB?style=flat-square&logo=python&logoColor=white)
-
-**Machine Learning & AI**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-8A2BE2?style=flat-square&logo=python&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat-square&logo=openai&logoColor=white)
-
-**Statistical Methods**
-
-![OLS Regression](https://img.shields.io/badge/OLS%20Regression-2E86AB?style=flat-square)
-![SARIMAX](https://img.shields.io/badge/SARIMAX-A23B72?style=flat-square)
-![Logistic Regression](https://img.shields.io/badge/Logistic%20Regression-F18F01?style=flat-square)
-![Survival Analysis](https://img.shields.io/badge/Survival%20Analysis-C73E1D?style=flat-square)
-![Multilevel Frailty Models](https://img.shields.io/badge/Multilevel%20Frailty%20Models-3B1F2B?style=flat-square)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP%20BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 ---
 
 ## 💻 Terminal Stats
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║              aditi@portfolio ~ % ./career --stats            ║
-╠══════════════════════════════════════════════════════════════╣
-║  Experience .............. 4 years (academic + professional) ║
-║  Current Role ............ Data Analyst @ Louis Vuitton      ║
-║  Forecast Accuracy ....... 98% (OLS + SARIMAX model)         ║
-║  Reservoir Model Acc. .... 94% (OVR Logistic Regression)     ║
-║  Traffic Sign Model Acc. . 94.2% (R-CNN, 12,630 test images) ║
-║  Cloud Platforms ......... AWS (Bedrock, Lambda, S3) · GCP   ║
-║  Research Papers ......... Co-authored (NYU Dentistry)       ║
-║  Industries .............. Retail · Energy · Research · AI   ║
-║  Sectors Covered ......... Luxury · Healthcare · ESG · CV    ║
-╚══════════════════════════════════════════════════════════════╝
+```bash
+$ whoami
+  GITBOOSTAI — Data Engineer | ETL & Cloud Data Infrastructure
+
+$ cat experience.log
+  ► Data Scientist @ Assurant          [ Jun 2024 – Present     ]
+  ► Data Scientist @ Goldman Sachs     [ Aug 2022 – 2024        ]
+  ► Years of Experience                [ 4 years                ]
+
+$ ls domains/
+  financial_services/   insurance/   cloud_infrastructure/   ml_pipelines/
+
+$ cat specializations.txt
+  ✔ ETL Pipelines & Workflow Orchestration (Airflow, Spark)
+  ✔ Fraud Detection Systems
+  ✔ NLP & Document Classification
+  ✔ Customer Churn Modeling
+  ✔ Cloud Deployment (AWS)
+  ✔ Data Warehouse Design & Data Modeling
+  ✔ Dashboard Development & Business Reporting
+
+$ cat certifications.txt
+  ✔ AWS Certification
+  ✔ Databricks Certification
+  ✔ AI and Machine Learning – Coursera
+
+$ echo "Status"
+  🟢 Open to Data Engineering Opportunities
 ```
 
 ---
 
 ## 🎓 Education
 
-| Degree | Institution | GPA | Graduation |
-|---|---|---|---|
-| MS Computer Science | New York University | 3.77 / 4.0 | May 2025 |
-| BS Computer Science | SRM University | 3.82 / 4.0 | May 2023 |
+| Degree | Institution | Year |
+|--------|-------------|------|
+| Master of Science, Data Science | Rowan University | 2026 |
+| Bachelor of Technology, Electronics and Communication Engineering | Kakatiya Institute of Technology and Science | 2024 |
+
+---
+
+## 👤 About Me
+
+I'm a **Data Engineer** with 4 years of experience building scalable data infrastructure and machine learning solutions in high-stakes domains like financial services and insurance. My career has taken me from engineering fraud detection pipelines at **Goldman Sachs** to automating insurance data workflows at **Assurant** — consistently turning raw, complex datasets into reliable, actionable data products.
+
+My core strengths lie in designing end-to-end **ETL pipelines**, architecting **data warehouse** solutions, and deploying **machine learning models** to production on **AWS cloud infrastructure**. I've built fraud detection systems at scale using **Apache Spark**, applied **NLP techniques** to automate document processing, and developed customer churn models that directly informed business retention strategy.
+
+I thrive in **agile environments**, enjoy mentoring junior engineers, and bring a cross-functional mindset — bridging the gap between raw data and the insights stakeholders actually need. With certifications in **AWS** and **Databricks**, and a Master's in Data Science underway at Rowan University, I'm committed to staying at the forefront of the data engineering craft.
+
+> *"Transforming raw data into infrastructure that drives decisions — that's what gets me up in the morning."*
 
 ---
 
 ## 🚀 Featured Projects
 
-> *Projects sourced from my GitHub repositories.*
+### 📊 [retail-sales-sql-analysis](https://github.com/GITBOOSTAI/retail-sales-sql-analysis)
+> A portfolio SQL project analyzing retail sales data with 15+ queries covering aggregations, joins, window functions, and CTEs, plus an Excel summary dashboard.
+
+`SQL` `Window Functions` `CTEs` `Aggregations` `Excel Dashboard`
 
 ---
 
-### 📊 [retail-sales-sql-analysis](https://github.com/aditigawande/retail-sales-sql-analysis)
+### 📈 [algotrading-dashboard](https://github.com/GITBOOSTAI/algotrading-dashboard)
+> An algorithmic trading dashboard built for visualizing and tracking trading strategies and performance metrics.
 
-A portfolio SQL project analyzing retail sales data with **15+ queries** covering aggregations, joins, window functions, and CTEs, plus an Excel summary dashboard.
-
-`SQL` `Excel` `CTEs` `Window Functions` `Data Analysis`
-
----
-
-### 💼 [Job-Radar-](https://github.com/aditigawande/Job-Radar-)
-
-A platform helping IT job seekers land jobs faster by consolidating job applications into a single unified interface — streamlining the search-to-apply pipeline.
-
-`TypeScript` `Job Search` `Full Stack` `Platform`
+`HTML` `Dashboard` `Trading`
 
 ---
 
-### 📈 [algotrading-dashboard](https://github.com/aditigawande/algotrading-dashboard)
+### 💼 [Job-Radar-](https://github.com/GITBOOSTAI/Job-Radar-)
+> Helping IT job seekers land jobs faster by consolidating job applications onto a single platform.
 
-An algorithmic trading dashboard built with HTML — visualizing trading signals, performance metrics, and market data in an interactive interface.
-
-`HTML` `Dashboard` `Finance` `Data Visualization`
-
----
-
-### 💸 [Expenses-Dashboard](https://github.com/aditigawande/Expenses-Dashboard)
-
-An interactive expenses tracking dashboard built in HTML for monitoring and visualizing personal or business spending patterns.
-
-`HTML` `Dashboard` `Analytics` `Finance`
+`TypeScript` `Job Search` `Platform`
 
 ---
 
-### 🏢 [Business-Dashboard](https://github.com/aditigawande/Business-Dashboard)
+### 🏢 [Business-Dashboard](https://github.com/GITBOOSTAI/Business-Dashboard)
+> A business intelligence dashboard for visualizing key operational and performance metrics.
 
-A business intelligence dashboard built in HTML, designed to surface key operational and performance metrics in a clean, accessible format.
-
-`HTML` `BI Dashboard` `Analytics`
-
----
-
-### 🍽️ [ginnys-kitchen-website](https://github.com/aditigawande/ginnys-kitchen-website)
-
-A Python-powered website for a kitchen/restaurant brand — combining backend logic with a polished front-end experience.
-
-`Python` `Web Development` `Full Stack`
+`HTML` `Dashboard` `Business Intelligence`
 
 ---
 
-### 👥 [F1-DREAM-JOBS-HRMS](https://github.com/aditigawande/F1-DREAM-JOBS-HRMS)
+### 💰 [Expenses-Dashboard](https://github.com/GITBOOSTAI/Expenses-Dashboard)
+> An interactive expenses tracking dashboard for financial data visualization.
 
-A Human Resource Management System (HRMS) built in JavaScript — designed to manage employee records, workflows, and organizational operations.
-
-`JavaScript` `HRMS` `Full Stack` `Web App`
-
----
-
-### 🤖 [gitboost-ai](https://github.com/aditigawande/gitboost-ai)
-
-An AI-powered TypeScript tool designed to enhance and automate developer workflows around GitHub activity and productivity.
-
-`TypeScript` `AI` `Developer Tools` `Automation`
+`HTML` `Dashboard` `Finance`
 
 ---
 
@@ -174,15 +122,14 @@ An AI-powered TypeScript tool designed to enhance and automate developer workflo
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/ag9500@nyu.edu-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ag9500@nyu.edu)
-[![LinkedIn](https://img.shields.io/badge/linkedin.com%2Fin%2Faditigawande-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aditigawande)
-
-*Open to Data Analyst, Data Science, and ML Engineering roles — let's connect!*
+[![Email](https://img.shields.io/badge/Email-demo@gitboostai.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:demo@gitboostai.com)
 
 </div>
 
 ---
 
 <div align="center">
-<sub>Built with 💙 · Powered by data, curiosity, and too much coffee</sub>
+
+*Built with 🔧 by GITBOOSTAI — Engineering data pipelines that scale.*
+
 </div>
